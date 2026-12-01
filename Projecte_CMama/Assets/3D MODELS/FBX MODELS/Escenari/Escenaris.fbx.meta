@@ -1,0 +1,329 @@
+fileFormatVersion: 2
+guid: 0517b535232c9e34b86f78528075a0c6
+ModelImporter:
+  serializedVersion: 24501
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cartell Lavabo D
+    second: {fileID: 2100000, guid: 62adcfbbbd0376f4fa3228ca8cc1982b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cartell Lavabo H
+    second: {fileID: 2100000, guid: b8d010a71116dbe4b974a99ca13d43eb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cartell P1
+    second: {fileID: 2100000, guid: df0e4f2c9552c154498243fb17b6592c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cartell Sanitari
+    second: {fileID: 2100000, guid: 4b63309477c243149ac7372da76bb006, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Cartell Senyalitacio
+    second: {fileID: 2100000, guid: a843a177d81e7c5408cc105d73b975ce, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Control Ascensor
+    second: {fileID: 2100000, guid: 80bc3b2191dbada46b14b44679126517, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Finestres
+    second: {fileID: 2100000, guid: eb7ce3d609bf15544a23ff381b1289ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Finestres.001
+    second: {fileID: 2100000, guid: 77667c3006a5a0441a0d100a22234516, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lampada
+    second: {fileID: 2100000, guid: 2fb1e3ba19d731942926d679f72ad37a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lampada Llums
+    second: {fileID: 2100000, guid: 75faaadf0f1a08e40ac5f03b278b4905, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Lampada Material
+    second: {fileID: 2100000, guid: 0badcb302e77ab34ab9aa83d18ddc707, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Llums
+    second: {fileID: 2100000, guid: cc19c1356a89fbb46aea87bc387864ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PVC Finestres
+    second: {fileID: 2100000, guid: eaa95d9ca36657d47b172def69c56a3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PVC Finestres.001
+    second: {fileID: 2100000, guid: 81f166a49a634ed4794f86c420defbe6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parets 2 S
+    second: {fileID: 2100000, guid: f5560629eff917e4fbd1b9c0d1f16af7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parets S
+    second: {fileID: 2100000, guid: ec1e79b5fbbe77b4ea2643160c2b8c63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parets V 1
+    second: {fileID: 2100000, guid: 88bb4e7a5e4b8124096d6651b307f365, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parets V 2
+    second: {fileID: 2100000, guid: 5f8d69b5e16accc4dbcb6ed702979b34, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Parets panells
+    second: {fileID: 2100000, guid: 48fb3a9743c6c0542984b9f79003d0ff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastic Lampada.001
+    second: {fileID: 2100000, guid: 8f7b71eaa51a1594d92ff4ea8571130b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porta Consulta
+    second: {fileID: 2100000, guid: 1c7d6e59f171b7340af9bbaa6d526f0c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porta S
+    second: {fileID: 2100000, guid: 5ff6fdc3430bd1d4f85372db48ffd56f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Porta Vestuari
+    second: {fileID: 2100000, guid: 03c26246b9d0015499503753752e300e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rajola
+    second: {fileID: 2100000, guid: 7007562704fb9fb479dc95ae7b864259, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rajola S
+    second: {fileID: 2100000, guid: d4d9ef6941888fd48b1f12ff354be982, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sostre
+    second: {fileID: 2100000, guid: ad117633a66eb084d94289b6a156f470, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Sostre S
+    second: {fileID: 2100000, guid: ea6a46e2530dc344894feb37339b3cff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Terra V
+    second: {fileID: 2100000, guid: 25e06c0a71f9ba3409915f8d6d20f05e, type: 2}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cartell Senyalitzacio
+    second: {fileID: 2800000, guid: 64abfa0541a1a404297e56ab5455206b, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cartell_P1
+    second: {fileID: 2800000, guid: 8c1b30029065fa344b6b3a7ef7e563c1, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Cartell_Salut
+    second: {fileID: 2800000, guid: 1f77ea07c69b7104d9cce214740637c7, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Control ascensor
+    second: {fileID: 2800000, guid: 8693d5bfc9ffb3a44a2182896ed514a2, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Control ascensor_normal
+    second: {fileID: 2800000, guid: 06b0575257d47504bbbfe43f2097c9dc, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Control ascensor_specular
+    second: {fileID: 2800000, guid: 96b09ef7178a0fa4eb8be55eee11384f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Gemini_Generated_Image_jzfpaojzfpaojzfp
+    second: {fileID: 2800000, guid: 2de3084cc86edf047a1039118e2c2a58, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lavabo Dones
+    second: {fileID: 2800000, guid: b6138b7c005462c48bda24cc0c5407ef, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Lavabo Homes
+    second: {fileID: 2800000, guid: 9b9f39ab1a7e0b741a29ee3de80441af, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Parets
+    second: {fileID: 2800000, guid: 4a1a836e2daa6b94c9b3d1dd85012325, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Porta
+    second: {fileID: 2800000, guid: fa46b0384fdd5394b8f87925f067a22e, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Porta_Consultes
+    second: {fileID: 2800000, guid: c87a222763c1c774eb395b829430af4f, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Porta_Vestuari
+    second: {fileID: 2800000, guid: 5526a5d9ecb34f146964c8b7ef7286d0, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Rajola
+    second: {fileID: 2800000, guid: 57d57ac1039260b489e3c24850a6b6f3, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Terra V
+    second: {fileID: 2800000, guid: d4947cb030261114198937095e09be15, type: 3}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
