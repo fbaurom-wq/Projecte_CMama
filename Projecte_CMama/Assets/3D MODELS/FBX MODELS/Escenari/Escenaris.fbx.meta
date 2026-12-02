@@ -148,77 +148,82 @@ ModelImporter:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Cartell Senyalitzacio
-    second: {fileID: 2800000, guid: 64abfa0541a1a404297e56ab5455206b, type: 3}
+    second: {fileID: 2800000, guid: a11a58d0b9bf58a4bbfff01737878042, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Cartell_P1
-    second: {fileID: 2800000, guid: 8c1b30029065fa344b6b3a7ef7e563c1, type: 3}
+    second: {fileID: 2800000, guid: b3d557ead837e9a408f07aa32a120563, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Cartell_Salut
-    second: {fileID: 2800000, guid: 1f77ea07c69b7104d9cce214740637c7, type: 3}
+    second: {fileID: 2800000, guid: 9a6cca5e7515a7b4c9bac445f33b829b, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Control ascensor
-    second: {fileID: 2800000, guid: 8693d5bfc9ffb3a44a2182896ed514a2, type: 3}
+    second: {fileID: 2800000, guid: 5ffc6dfdba49ae74d9911619fe5ff793, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Control ascensor_normal
-    second: {fileID: 2800000, guid: 06b0575257d47504bbbfe43f2097c9dc, type: 3}
+    second: {fileID: 2800000, guid: 5d7ef697eb3eb154e91c0c5a19b54a73, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Control ascensor_specular
-    second: {fileID: 2800000, guid: 96b09ef7178a0fa4eb8be55eee11384f, type: 3}
+    second: {fileID: 2800000, guid: 9301623c6d70a1a4c82763f8037b5424, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Gemini_Generated_Image_jzfpaojzfpaojzfp
-    second: {fileID: 2800000, guid: 2de3084cc86edf047a1039118e2c2a58, type: 3}
+    second: {fileID: 2800000, guid: 54ff3ffdd67f889478f45ef508866ccd, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Lavabo Dones
-    second: {fileID: 2800000, guid: b6138b7c005462c48bda24cc0c5407ef, type: 3}
+    second: {fileID: 2800000, guid: 13c82e062aad1294ca76c2b9d013867e, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Lavabo Homes
-    second: {fileID: 2800000, guid: 9b9f39ab1a7e0b741a29ee3de80441af, type: 3}
+    second: {fileID: 2800000, guid: 5bcbb1449186ca4468414172ce605cee, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Parets
-    second: {fileID: 2800000, guid: 4a1a836e2daa6b94c9b3d1dd85012325, type: 3}
+    second: {fileID: 2800000, guid: 1dda7ee5165487349aadc4e93ede5e75, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Porta
-    second: {fileID: 2800000, guid: fa46b0384fdd5394b8f87925f067a22e, type: 3}
+    second: {fileID: 2800000, guid: 5c28c3eac21eef44180f56488629e0aa, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Porta_Consultes
-    second: {fileID: 2800000, guid: c87a222763c1c774eb395b829430af4f, type: 3}
+    second: {fileID: 2800000, guid: fc5b16736709fb44ca43bb9f110ccd1a, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Porta_Vestuari
-    second: {fileID: 2800000, guid: 5526a5d9ecb34f146964c8b7ef7286d0, type: 3}
+    second: {fileID: 2800000, guid: 437918e58f05bf342b85988cf674f1b8, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Rajola
-    second: {fileID: 2800000, guid: 57d57ac1039260b489e3c24850a6b6f3, type: 3}
+    second: {fileID: 2800000, guid: 4d1a6a743257a814b9975e729382ba8c, type: 3}
+  - first:
+      type: UnityEngine:Texture2D
+      assembly: UnityEngine.CoreModule
+      name: Rajola S
+    second: {fileID: 2800000, guid: 5c88ca548c76543438e5f4d8a3194fda, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Terra V
-    second: {fileID: 2800000, guid: d4947cb030261114198937095e09be15, type: 3}
+    second: {fileID: 2800000, guid: ee1376e9f7503514caa0503cef1b3028, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
