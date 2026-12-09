@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 939243aa41f38fc43b4ec64cc46240a0
+guid: 17e13c5058367cc4a9a462f0d640066e
 ModelImporter:
   serializedVersion: 24501
   internalIDToNameTable: []
@@ -43,32 +43,32 @@ ModelImporter:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ascensor
-    second: {fileID: 2800000, guid: ff84b2f12d0432040ba5345808e40e63, type: 3}
+    second: {fileID: 2800000, guid: 13d463d55e736654e989d769a3d513c3, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Ascensor_Parets
-    second: {fileID: 2800000, guid: 667ce99b398f77b488180fb587f0a7b3, type: 3}
+    second: {fileID: 2800000, guid: 7b6c52a2b2fc3694c98a9d856b95b9bc, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Interruptor Ascensor
-    second: {fileID: 2800000, guid: f64ea4813af601941b94211f0e5cb617, type: 3}
+    second: {fileID: 2800000, guid: 4759875cb6f6e4c408ce2c0d138f34a5, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Interruptor Ascensor_normal
-    second: {fileID: 2800000, guid: eed6c86ed58629545ac463466586573c, type: 3}
+    second: {fileID: 2800000, guid: 49d70eadb0624844bb5fed9d48986607, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Interruptor Ascensor_specular
-    second: {fileID: 2800000, guid: adc6ad0d653e8d64c8fc596dab52b621, type: 3}
+    second: {fileID: 2800000, guid: de4f7f72792b8ea42b4df4f0a034a0da, type: 3}
   - first:
       type: UnityEngine:Texture2D
       assembly: UnityEngine.CoreModule
       name: Terra_Ascensor
-    second: {fileID: 2800000, guid: 8b5a29ae8ca236141b2bd70ecc3ea13d, type: 3}
+    second: {fileID: 2800000, guid: 63f964e64c9f2774c985bdba78f85a26, type: 3}
   materials:
     materialImportMode: 2
     materialName: 0
