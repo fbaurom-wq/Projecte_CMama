@@ -42,9 +42,6 @@ public class ElevatorMovement : MonoBehaviour
         if (!moving)
         {
             return;
-            ++currentFloor;
-            currentFloor = currentFloor % floors.Count;
-            GoToFloor(currentFloor);
         }
 
         elapsed += Time.deltaTime;
@@ -76,6 +73,8 @@ public class ElevatorMovement : MonoBehaviour
             elevator.transform.localPosition = targetPos;
             moving = false;
         }
+
+        Debug.Log("Set floor " + floorIndex + " as destination");
     }
 
     public static float SmootherStep(float t)

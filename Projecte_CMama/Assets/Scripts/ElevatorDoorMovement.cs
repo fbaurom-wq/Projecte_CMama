@@ -1,3 +1,4 @@
+using Unity.Android.Types;
 using UnityEngine;
 
 public class ElevatorDoorMovement : MonoBehaviour
@@ -8,7 +9,7 @@ public class ElevatorDoorMovement : MonoBehaviour
 
     public float operationTimer = 3.0f;
     private float currentOpTimer;
-    private float dir = 1.0f;
+    private float targetT, openness;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -25,15 +26,17 @@ public class ElevatorDoorMovement : MonoBehaviour
 
     private void FixedUpdate()
     {
-        currentOpTimer += Time.deltaTime * dir;
+        float step = operationTimer <= 0.0f ? 1.0f : Time.deltaTime / operationTimer;
+        openness = Mathf.MoveTowards(openness, targetT, step);
 
-        if (currentOpTimer >= operationTimer || currentOpTimer <= 0.0f)
-            dir = -dir;
-
-        float t = ElevatorMovement.SmootherStep(currentOpTimer / operationTimer);
+        float t = ElevatorMovement.SmootherStep(openness);
         leftDoor.transform.localPosition = originLeft + displacementLeft * t;
         rightDoor.transform.localPosition = originRight + displacementRight * t;
     }
 
-    
+    public void SetOpen(bool open)
+    {
+        targetT = open ? 1.0f : 0.0f;
+    }
+
 }
